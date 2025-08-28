@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Front-End Roadmap – Cards</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --grad: linear-gradient(135deg, #1e3a8a 0%, #7c3aed 50%, #0ea5e9 100%);} 
+    body { font-family: Inter, Cairo, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji"; }
+    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.08); }
+    .card { background: rgba(255,255,255,0.85); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+    .badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold; }
+    @media print { .noprint { display:none } body { background:white } .card { break-inside: avoid } }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-900 text-slate-900">
+  <!-- Header -->
+  <header class="relative">
+    <div class="absolute inset-0" style="background: var(--grad);"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">Front‑End Roadmap — Card View</h1>
+          <p class="mt-3 text-white/90 max-w-2xl">A concise, practical path from absolute beginner to job‑ready Front‑End Developer. Split into stages with one technology per card.</p>
+          <p class="mt-2 text-white/80 text-sm">Based on the community roadmap at <a class="underline decoration-white/40 hover:decoration-white" href="https://roadmap.sh/frontend" target="_blank" rel="noreferrer">roadmap.sh/frontend</a>.</p>
+        </div>
+        <div class="noprint flex items-center gap-3">
+          <button id="toggleLang" class="rounded-2xl bg-white/10 text-white hover:bg-white/20 border border-white/20 backdrop-blur px-4 py-2 text-sm font-semibold">عربي / English</button>
+          <button onclick="window.print()" class="rounded-2xl bg-white text-slate-900 hover:bg-slate-100 px-4 py-2 text-sm font-semibold">Print / Save PDF</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <main id="content" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+    <section class="glass rounded-3xl p-6 md:p-8 shadow-soft">
+      <!-- Stage 1 -->
+      <div class="mb-10">
+        <div class="flex items-center justify-between flex-wrap gap-3">
+          <h2 class="text-xl md:text-2xl font-extrabold text-white">Stage 1 — Fundamentals (1–3 months)</h2>
+          <span class="text-white/90 text-sm">Focus: Learn by building tiny pages daily</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+          <!-- HTML Card -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">HTML</h3>
+              <span class="badge bg-emerald-100 text-emerald-800">Structure</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Build the skeleton of the page: headings, paragraphs, images, links, forms. Use semantic tags for meaning and accessibility.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Semantic HTML</li>
+              <li>Forms & validation</li>
+              <li>Basic SEO & accessibility</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Common mistake: memorizing tags instead of building pages.</footer>
+          </article>
+          <!-- CSS Card -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">CSS</h3>
+              <span class="badge bg-sky-100 text-sky-800">Design</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Style the page: layout, colors, spacing, typography. Make it responsive across mobile and desktop.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Flexbox & Grid</li>
+              <li>Responsive design</li>
+              <li>Transitions & animations</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Common mistake: skipping layout fundamentals.</footer>
+          </article>
+          <!-- JS Card -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">JavaScript</h3>
+              <span class="badge bg-amber-100 text-amber-800">Interaction</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Add interactivity: listen to events, manipulate the DOM, and fetch data from APIs.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Basics + ES6</li>
+              <li>DOM & Events</li>
+              <li>Fetch API</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Common mistake: watching tutorials without building.</footer>
+          </article>
+        </div>
+      </div>
+
+      <!-- Stage 2 -->
+      <div class="mb-10">
+        <div class="flex items-center justify-between flex-wrap gap-3">
+          <h2 class="text-xl md:text-2xl font-extrabold text-white">Stage 2 — From Beginner to Intermediate (2–4 months)</h2>
+          <span class="text-white/90 text-sm">Focus: Version control + responsive projects</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+          <!-- Git/GitHub -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">Git & GitHub</h3>
+              <span class="badge bg-slate-100 text-slate-800">Workflow</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Track changes, collaborate, and publish your projects. Build a portfolio of small apps.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Init, commit, branch</li>
+              <li>Pull/merge requests</li>
+              <li>GitHub Pages</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Mistake: keeping projects local and unseen.</footer>
+          </article>
+          <!-- Responsive & SASS -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">Responsive & SASS</h3>
+              <span class="badge bg-fuchsia-100 text-fuchsia-800">Styling</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Ship clean, maintainable CSS and ensure layouts adapt to every screen.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Media queries</li>
+              <li>Utility classes / BEM</li>
+              <li>SASS fundamentals</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Mistake: bloated CSS without structure.</footer>
+          </article>
+          <!-- JS Advanced -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">JavaScript Advanced</h3>
+              <span class="badge bg-amber-100 text-amber-800">Depth</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Strengthen problem‑solving and browser knowledge.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Modules & tooling (Vite)</li>
+              <li>Async/await & promises</li>
+              <li>APIs & error handling</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Mistake: jumping to frameworks too early.</footer>
+          </article>
+        </div>
+      </div>
+
+      <!-- Stage 3 -->
+      <div class="mb-2">
+        <div class="flex items-center justify-between flex-wrap gap-3">
+          <h2 class="text-xl md:text-2xl font-extrabold text-white">Stage 3 — Professional & Job‑Ready (3–6 months)</h2>
+          <span class="text-white/90 text-sm">Focus: One framework + solid projects</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+          <!-- React -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">React</h3>
+              <span class="badge bg-blue-100 text-blue-800">Framework</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Learn a modern library to build components and manage state.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Components & props</li>
+              <li>Hooks (useState/useEffect)</li>
+              <li>Routing (React Router)</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Mistake: learning many frameworks at once.</footer>
+          </article>
+          <!-- UI & CSS Frameworks -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">Tailwind / Bootstrap</h3>
+              <span class="badge bg-teal-100 text-teal-800">UI Speed</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Ship faster with consistent, responsive UI building blocks.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Design systems basics</li>
+              <li>Reusable components</li>
+              <li>Accessibility checks</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Mistake: relying on frameworks to fix poor CSS basics.</footer>
+          </article>
+          <!-- Projects -->
+          <article class="card rounded-2xl p-5 shadow-soft">
+            <header class="flex items-center justify-between">
+              <h3 class="text-lg font-extrabold">Projects & Portfolio</h3>
+              <span class="badge bg-violet-100 text-violet-800">Career</span>
+            </header>
+            <p class="mt-3 text-sm leading-6 text-slate-700">Build 3–5 solid projects that show real‑world skills and deploy them.</p>
+            <ul class="mt-3 space-y-1 text-sm text-slate-700 list-disc pl-5">
+              <li>Portfolio site + GitHub</li>
+              <li>E‑commerce / Dashboard app</li>
+              <li>API integration & auth basics</li>
+            </ul>
+            <footer class="mt-4 text-xs text-slate-600">Tip: write short READMEs explaining decisions.</footer>
+          </article>
+        </div>
+      </div>
+
+      <div class="mt-8 text-sm text-white/95">
+        <p>Estimated total time: <strong>6–9 months</strong> with consistent daily practice.</p>
+        <p class="mt-1">Source roadmap inspiration: <a class="underline" href="https://roadmap.sh/frontend" target="_blank" rel="noreferrer">roadmap.sh/frontend</a></p>
+      </div>
+    </section>
+
+    <!-- Arabic mirror (hidden by default) -->
+    <section id="ar" class="hidden mt-8">
+      <div class="glass rounded-3xl p-6 md:p-8 shadow-soft">
+        <h2 class="text-2xl font-extrabold text-white mb-4">الخريطة — كروت مبسطة</h2>
+        <p class="text-white/90">نسخة عربية مختصرة من نفس الكروت لو حبيت تعرضها للجمهور العربي.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-center text-white/70">
+    <p>© 2025 — Made for Ibrahim. Print this page to export a clean PDF.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('toggleLang');
+    const main = document.getElementById('content');
+    const ar = document.getElementById('ar');
+    let isAR = false;
+    btn?.addEventListener('click', () => {
+      isAR = !isAR;
+      document.documentElement.dir = isAR ? 'rtl' : 'ltr';
+      document.documentElement.lang = isAR ? 'ar' : 'en';
+      if (isAR) { ar.classList.remove('hidden'); main.classList.add('hidden'); }
+      else { ar.classList.add('hidden'); main.classList.remove('hidden'); }
+    });
+  </script>
+</body>
+</html>
